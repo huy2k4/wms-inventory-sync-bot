@@ -1,0 +1,26 @@
+SKU_ID,Product_Name,Warehouse_Zone,Bin_Location,Current_Stock,Minimum_Threshold,Last_Updated
+SKU-001,Cardboard Box 30x30,Zone-A,A-01-01,250,100,2026-06-30 08:00:00
+SKU-002,Stretch Wrap Film,Zone-A,A-01-02,15,50,2026-06-30 09:15:00
+SKU-003,Bubble Wrap Roll,Zone-A,,80,80,2026-06-29 17:30:00
+SKU-004,Packing Tape 48mm,Zone-A,A-02-01,5,30,2026-06-30 10:00:00
+SKU-005,Wooden Pallet 120x80,Zone-B,B-01-01,400,200,2026-06-30 08:30:00
+SKU-006,Euro Pallet 120x100,Zone-B,B-01-02,180,200,2026-06-29 16:00:00
+SKU-007,Pallet Wrap Net,Zone-B,,0,50,2026-06-30 11:00:00
+SKU-008,Forklift Battery Pack,Zone-B,B-02-01,8,10,2026-06-30 07:45:00
+SKU-009,Hand Truck Dolly,Zone-C,C-01-01,35,20,2026-06-30 09:00:00
+SKU-010,Conveyor Belt 5m,Zone-C,C-01-02,2,5,2026-06-29 14:00:00
+SKU-011,Barcode Scanner Zebra,Zone-C,C-02-01,12,15,2026-06-30 10:30:00
+SKU-012,RFID Label Roll,Zone-C,,0,100,2026-06-30 12:00:00
+SKU-013,Thermal Transfer Label,Zone-D,D-01-01,5000,1000,2026-06-30 08:00:00
+SKU-014,Ink Ribbon Wax 110mm,Zone-D,D-01-02,20,50,2026-06-29 18:00:00
+SKU-015,Barcode Printer Zebra,Zone-D,D-02-01,3,5,2026-06-30 09:30:00
+SKU-016,Label Applicator Machine,Zone-D,,1,2,2026-06-30 11:30:00
+SKU-017,Anti-Static Bag 30x40,Zone-E,E-01-01,1500,500,2026-06-30 07:00:00
+SKU-018,Foam Corner Protector,Zone-E,E-01-02,60,100,2026-06-29 15:00:00
+SKU-019,Vacuum Seal Bag 50x70,Zone-E,E-02-01,0,200,2026-06-30 12:30:00
+SKU-020,Desiccant Silica Gel,Zone-E,E-02-02,800,250,2026-06-30 08:45:00
+SKU-021,Air Cushion Film,Zone-A,A-03-01,10,40,2026-06-30 13:00:00
+SKU-022,Shrink Wrap Bag,Zone-B,B-03-01,75,150,2026-06-30 13:15:00
+SKU-023,Corrugated Divider,Zone-C,C-03-01,300,100,2026-06-30 13:30:00
+SKU-024,Paper Honeycomb Wrap,Zone-D,,45,60,2026-06-30 13:45:00
+SKU-025,Moisture Barrier Bag,Zone-E,E-03-01,90,200,2026-06-30 14:00:00
